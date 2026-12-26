@@ -1,0 +1,11 @@
+[
+  { "name": "checkout flow", "passed": true, "durationMs": 2400 },
+  { "name": "checkout flow", "passed": false, "durationMs": 5100 },
+  { "name": "checkout flow", "passed": true, "durationMs": 2300 },
+  { "name": "checkout flow", "passed": false, "durationMs": 4900 },
+  { "name": "login with valid user", "passed": true, "durationMs": 800 },
+  { "name": "login with valid user", "passed": true, "durationMs": 750 },
+  { "name": "payment retry", "passed": false, "durationMs": 3200 },
+  { "name": "payment retry", "passed": true, "durationMs": 1100 },
+  { "name": "payment retry", "passed": false, "durationMs": 3400 }
+]
