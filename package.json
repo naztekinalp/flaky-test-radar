@@ -1,0 +1,16 @@
+{
+  "name": "flaky-test-radar",
+  "version": "0.1.0",
+  "description": "Detect and prioritize flaky tests with clear signals",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "analyze": "ts-node src/index.ts"
+  },
+  "keywords": ["qa", "flaky-tests", "stability", "ci"],
+  "author": "Naz Tekinalp",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
